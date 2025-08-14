@@ -1,0 +1,10 @@
+console.warn("warning");
+console.warn("look oo");
+console.warn("look out");
+console.warn("danger");
+console.warn("get away");
+console.warn("get away you");
+console.warn("get");
+console.warn("out");
+console.warn("enter");
+console.warn("evil");

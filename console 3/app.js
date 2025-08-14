@@ -1,0 +1,10 @@
+console.log(10,"hello",true);
+console.log(20,"what",true);
+console.log(30,"out",true);
+console.log(40,"if we",true);
+console.log(40,"can we",true);
+console.log(40,"what off",true);
+console.log(70,"get out",true);
+console.log(80,"control",true);
+console.log(90,"if that",true);
+console.log(100,"good day",true);

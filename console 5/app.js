@@ -1,0 +1,10 @@
+console.error("alert");
+console.error("activate");
+console.error("begin");
+console.error("end");
+console.error("when ever");
+console.error("good");
+console.error("contact");
+console.error("aviod");
+console.error("viod");
+console.error("error");

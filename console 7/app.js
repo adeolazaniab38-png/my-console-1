@@ -1,0 +1,10 @@
+console.table({name:"martins",emial:"info@fff.com"});
+console.table({name:"david",email:"info@dhy.com"});
+console.table({name:"quadri",email:"info@gfg.com"});
+console.table({name:"victor",email:"info@sane.com"});
+console.table({name:"endrick",email:"endrk@jyj.com"});
+console.table({name:"frank",email:"frav@ggg.com"});
+console.table({name:"gorge",email:"girg@mmm.com"});
+console.table({name:"john",email:"john@mmm.com"});
+console.table({name:"james",email:"jame@mmm.com"});
+console.table({name:"qwert",email:"qwer@mmm.com"});

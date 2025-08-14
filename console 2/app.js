@@ -1,0 +1,10 @@
+console.log("hello world");
+console.log("how can i help you");
+console.log("we have what you can get");
+console.log("we have millons of customers");
+console.log("can you work for 14 hours");
+console.log("you can pay by tranfer");
+console.log("have i good visit");
+console .log("have a good night");
+console.log("have i good day");
+console.log("bye");
